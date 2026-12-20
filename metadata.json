@@ -1,0 +1,6 @@
+{
+  "name": "স্কুল রেজাল্ট ম্যানেজমেন্ট সিস্টেম",
+  "description": "শিক্ষার্থী ব্যবস্থাপনা, নম্বর এন্ট্রি, GPA ও মেধাতালিকা এবং মার্কশিট PDF তৈরির পূর্ণাঙ্গ স্কুল রেজাল্ট ম্যানেজমেন্ট অ্যান্ড্রয়েড অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
